@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Indian Cricket Team Player Cards (2025)</title>
+
+
+  <link rel="icon" href="favicon.webp" type="image/webp" />
+
+  
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header>
+    <h1 class="title">Indian Cricket Team - 2025</h1>
+  </header>
+
+  <main class="container">
+    <section class="team-stats">
+      <p><strong>Team:</strong> <span id="team"></span></p>
+      <p><strong>Year:</strong> <span id="year"></span></p>
+      <p><strong>Head Coach:</strong> <span id="headcoach"></span></p>
+    </section>
+
+    
+    <section class="filter-section">
+      <label class="options-label" for="players">
+        Filter Players by Role:
+      </label>
+
+      <select name="players" id="players">
+        <option value="all">All Players</option>
+        <option value="batsman">Batsman</option>
+        <option value="bowler">Bowler</option>
+        <option value="all-rounder">All-Rounder</option>
+        <option value="wicket-keeper">Wicket Keeper</option>
+      </select>
+    </section>
+
+    
+    <section class="cards" id="player-cards" aria-live="polite">
+      
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2025 CricketApp | Built with JavaScript</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
